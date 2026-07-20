@@ -1,0 +1,36 @@
+.score-gauge {
+  position: relative;
+  width: 90px;
+  height: 90px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.gauge-svg {
+  transform: rotate(-90deg);
+}
+
+.gauge-progress {
+  transition: stroke-dashoffset 0.5s ease-in-out, stroke 0.5s ease;
+}
+
+.gauge-text {
+  position: absolute;
+  display: flex;
+  align-items: baseline;
+  justify-content: center;
+  font-family: inherit;
+  text-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+.gauge-value {
+  font-size: 26px;
+  font-weight: 700;
+}
+
+.gauge-label {
+  font-size: 12px;
+  font-weight: 500;
+  opacity: 0.8;
+}

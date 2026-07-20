@@ -1,0 +1,25 @@
+.confidence-badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 4px 10px;
+  border-radius: 12px;
+  font-size: 12px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.confidence-badge.gray {
+  background-color: #f1f3f4;
+  color: #5f6368;
+}
+
+.confidence-badge.amber {
+  background-color: #fff8e1;
+  color: #f57f17;
+}
+
+.confidence-badge.green {
+  background-color: #e8f5e9;
+  color: #2e7d32;
+}
